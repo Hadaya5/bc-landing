@@ -21,24 +21,24 @@ export function TestimonialPanel({ data }: Props) {
       <div
         className={cn(
           data.styles,
-          "w-full h-full flex items-center justify-center px-10"
+          "w-full h-full flex items-center justify-center px-10",
         )}
       >
         <div className="relative max-w-2xl text-center">
           <span
             className={cn(
               data.quoteColor,
-              "hidden md:inline font-serif absolute right-11/12 bottom-10 text-[16rem]"
+              "hidden md:inline font-serif absolute right-11/12 bottom-10 text-[16rem]",
             )}
           >
             “
           </span>
           <div className="flex flex-col sm:flex-row justify-center mb-10">
-            <div className="grid place-items-end grid-cols-11 gap-9 rounded-full w-40 h-50">
+            <div className="grid place-items-end grid-cols-11 gap-9 w-52 h-42 overflow-hidden">
               <img
                 src={data.image}
                 alt={data.name}
-                className="rounded-lg w-full h-full object-cover col-span-5"
+                className="w-full h-full col-span-5 rounded-t-full object-center"
               />
             </div>
             <div className="sm:col-span-6 sm:flex flex-col justify-center">
@@ -59,7 +59,7 @@ export function TestimonialPanel({ data }: Props) {
           <span
             className={cn(
               data.quoteColor,
-              "hidden md:inline font-serif absolute top-75 left-11/12 text-[16rem]"
+              "hidden md:inline font-serif absolute top-75 left-11/12 text-[16rem]",
             )}
           >
             ”
